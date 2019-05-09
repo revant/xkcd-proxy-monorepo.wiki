@@ -38,7 +38,7 @@ npm run test
 npm run test:e2e
 ```
 
-Create Docker Entry Point Script and make it executable `chmod +x docker-entrypoint.sh`
+Create Docker Entry Point Script (in `docker/` directory of monorepo root) and make it executable `chmod +x docker-entrypoint.sh`
 
 ```
 #!/bin/bash
