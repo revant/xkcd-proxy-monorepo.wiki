@@ -103,7 +103,7 @@ docker run --name xkcd_proxy_backend -d -p "8000:8000" xkcd-proxy-backend:latest
 # Frontend
 
 ```sh
-cd ../
+cd packages # change to monorepo-root/packages
 npm i nwb -g
 nwb new react-app xkcd-proxy-client
 cd xkcd-proxy-client
