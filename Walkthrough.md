@@ -174,8 +174,8 @@ COPY ./docker/nginx.conf /etc/nginx/conf.d/xkcdproxy.conf
 
 Build and try image
 
-```
-docker build -t xkcd-proxy-frontend .
+```sh
+# from monorepo root
 docker build -t xkcd-proxy-frontend packages/xkcd-proxy-client
 docker run --name xkcd_proxy_frontend -d -p "8080:8080" xkcd-proxy-frontend:latest
 ```
