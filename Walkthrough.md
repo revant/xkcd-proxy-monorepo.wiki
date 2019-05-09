@@ -149,6 +149,13 @@ server {
 }
 ```
 
+Place .dockerignore
+
+```
+node_modules
+dist
+```
+
 Drop Dockerfile
 
 ```
