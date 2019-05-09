@@ -93,7 +93,8 @@ CMD ["start"]
 
 Build and try image
 
-```
+```sh
+cd ../../ # from root of monorepo
 docker build -t xkcd-proxy-backend .
 docker run --name xkcd_proxy_backend xkcd-proxy-backend:latest
 ```
