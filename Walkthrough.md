@@ -169,7 +169,7 @@ Build and try image
 
 ```
 docker build -t xkcd-proxy-frontend .
-docker run --name xkcd_proxy_frontend -d -p "3000:3000" xkcd-proxy-frontend:latest
+docker run --name xkcd_proxy_frontend -d -p "8080:8080" xkcd-proxy-frontend:latest
 ```
 
 # Drone Pipe-line
