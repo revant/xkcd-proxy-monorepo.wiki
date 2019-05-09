@@ -118,7 +118,7 @@ Change App.js
 
 ```
 
-Drop `nginx.conf`
+Drop `docker/nginx.conf`
 
 ```
 upstream nodejs {
