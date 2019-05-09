@@ -97,7 +97,7 @@ Build and try image
 ```sh
 cd ../../ # from root of monorepo
 docker build -t xkcd-proxy-backend packages/xkcd-proxy-server
-docker run --name xkcd_proxy_backend xkcd-proxy-backend:latest
+docker run --name xkcd_proxy_backend -d -p "8000:8000" xkcd-proxy-backend:latest
 ```
 
 # Frontend
@@ -169,7 +169,7 @@ Build and try image
 
 ```
 docker build -t xkcd-proxy-frontend .
-docker run --name xkcd_proxy_frontend xkcd-proxy-frontend:latest
+docker run --name xkcd_proxy_frontend -d -p "3000:3000" xkcd-proxy-frontend:latest
 ```
 
 # Drone Pipe-line
