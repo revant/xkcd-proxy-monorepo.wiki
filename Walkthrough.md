@@ -19,7 +19,8 @@ import * as xkcd from 'xkcd';
   getXkcd(res) {
     xkcd(data => res.json(data));
   }
-// ... AppController
+// ... AppController, 
+// note: import Res from nestjs
   @Get('xkcd')
   xkcd(@Res() res) {
     this.appService.getXkcd(res);
