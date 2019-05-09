@@ -14,6 +14,8 @@ Change code
 
 ```ts
 // ... AppService
+import * as xkcd from 'xkcd';
+// ...
   getXkcd(res) {
     xkcd(data => res.json(data));
   }
