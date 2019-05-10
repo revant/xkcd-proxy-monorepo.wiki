@@ -1,7 +1,7 @@
 # Backend
 
 ```sh
-npm i lerna -g
+npm i lerna @nestjs/cli -g
 mkdir xkcd-proxy-monorepo
 cd xkcd-proxy-monorepo
 lerna init -i
@@ -115,7 +115,7 @@ npm run build
 Change App.js
 
 ```js
-
+// Edit UI to show result of `GET /xkcd` 
 ```
 
 Drop `docker/nginx.conf`
