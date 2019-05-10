@@ -118,7 +118,7 @@ Change App.js
 // Edit UI to show result of `GET /xkcd` 
 ```
 
-Drop `docker/nginx.conf`
+Place `docker/nginx.conf`
 
 ```
 upstream nodejs {
@@ -156,7 +156,7 @@ node_modules
 dist
 ```
 
-Drop Dockerfile
+Place Dockerfile
 
 ```
 FROM node:latest
