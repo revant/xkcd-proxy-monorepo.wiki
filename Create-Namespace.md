@@ -92,3 +92,17 @@ contexts:
 # Define current context
 current-context: manish
 ```
+Pack Config for gitlab / CI
+```sh
+ cat manish-config.yaml | base64         
+```
+```sh
+cat manish-config.yaml | base64 >> text.txt
+  save into text file
+```
+```sh
+ cat text.txt 
+```
+```sh
+k get namespaces 
+```
